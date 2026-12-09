@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Validated replay across two branches</title>
+  <desc id="desc">A committed workspace forks into two drafts. The first draft publishes. The second replays on the new head, using an earlier model reply if the request matches exactly.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#426479"/></marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="298" rx="18" fill="#f5f8fa" stroke="#c5d3dc"/>
+  <g stroke="#426479" stroke-width="2.2" fill="none" marker-end="url(#arrow)">
+    <path d="M184 147 C208 147 214 78 244 78"/>
+    <path d="M184 153 C208 153 214 222 244 222"/>
+    <path d="M422 78 H497"/>
+    <path d="M422 222 H497"/>
+    <path d="M594 104 V194"/>
+    <path d="M689 222 H737"/>
+  </g>
+  <g stroke="#3c6d87" stroke-width="1.4">
+    <rect x="24" y="121" width="160" height="58" rx="9" fill="#e6eef3"/>
+    <rect x="244" y="52" width="178" height="52" rx="9" fill="#dcedf3"/>
+    <rect x="244" y="196" width="178" height="52" rx="9" fill="#dcedf3"/>
+    <rect x="497" y="52" width="192" height="52" rx="9" fill="#e6eef3"/>
+    <rect x="497" y="196" width="192" height="52" rx="9" fill="#fff2d8"/>
+    <rect x="738" y="196" width="138" height="52" rx="9" fill="#e6eef3"/>
+  </g>
+  <g text-anchor="middle" fill="#152c3a" font-family="system-ui, sans-serif" font-size="17">
+    <text x="104" y="145">Workspace</text><text x="104" y="166" font-size="14">Version 0</text>
+    <text x="333" y="83">Branch A drafts</text>
+    <text x="333" y="228">Branch B drafts</text>
+    <text x="593" y="83">A publishes version 1</text>
+    <text x="593" y="228">B replays on version 1</text>
+    <text x="807" y="218">B publishes</text><text x="807" y="238" font-size="14">Version 2</text>
+    <text x="710" y="277" font-size="14">Reuse a model reply when its request matches exactly.</text>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+FROM docker.io/library/python:3.11-slim
+RUN install -d -m 0775 -o 65532 -g 65532 /app /usr/local/lib/tmerge
+COPY tmerge/adapters/shell_worker.py /usr/local/lib/tmerge/shell_worker.py
+COPY --chown=65532:65532 examples/greeting.txt /app/greeting.txt
+WORKDIR /app

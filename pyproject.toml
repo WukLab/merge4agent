@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmerge"
+version = "0.1.0"
+description = "Concurrent agent branches with validated workspace replay"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+[project.urls]
+Repository = "https://github.com/WukLab/merge4agent"
+
+[project.optional-dependencies]
+claude = ["claude-agent-sdk"]
+
+[project.scripts]
+tmerge = "tmerge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tmerge*"]
+
+[tool.setuptools.package-data]
+"*" = ["README.md", "Containerfile"]
