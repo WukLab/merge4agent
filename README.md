@@ -1,6 +1,40 @@
-# TMerge
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo.svg" alt="" width="64" height="64" align="absmiddle">
+  </picture>
+  TMerge
+</h1>
 
-TMerge: run AI agents concurrently on one live workspace, with the result of running them one at a time.
+<p align="center"><b>Serializable execution for concurrent AI agents, at parallel speed.</b></p>
+
+<p align="center">
+TMerge lets several AI agents, and people, work on one live workspace at the same time, with the result of
+running them one at a time. Each branch drafts on a private fork. To merge a branch, TMerge re-runs its cheap
+tool calls on the latest committed workspace and reuses every recorded model reply whose input is unchanged,
+calling the model again only where the input changed.
+</p>
+
+<p align="center">
+It works with unmodified Claude Code and Codex CLI clients and with people editing alongside agents. In the
+paper's evaluation on 40 task groups from OSWorld, WebArena, WorkBench, AppWorld and TerminalBench, TMerge is
+32% faster than serial execution and up to 61% faster than existing approaches, and succeeds as often as
+serial execution.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/License-Apache_2.0-blue"></a>
+  <img alt="Status: alpha" src="https://img.shields.io/badge/status-alpha-orange">
+  <img alt="Python 3.11+" src="https://img.shields.io/badge/python-3.11%2B-blue">
+  <img alt="Platform: macOS and Linux" src="https://img.shields.io/badge/platform-macOS_%7C_Linux-lightgrey">
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.14219"><b>📄 Paper</b></a> ·
+  <a href="https://mlsys.wuklab.io/posts/tmerge/">Blog post</a> ·
+  <a href="docs/architecture.md">Architecture</a> ·
+  <a href="https://mlsys.wuklab.io/posts/tclone/">TClone</a>
+</p>
 
 ## The Problem
 
@@ -21,7 +55,7 @@ Each branch drafts on a private fork. To merge, TMerge re-runs the branch's tool
 3. The publication authority receives a finished branch's trace.
 4. It replays the trace on the head and publishes the result.
 
-See the [architecture guide](docs/architecture.md). The paper link is pending.
+See the [architecture guide](docs/architecture.md), the [paper](https://arxiv.org/abs/2612.14219) and the [blog post](https://mlsys.wuklab.io/posts/tmerge/).
 
 ## Concepts
 
@@ -250,7 +284,9 @@ With Claude Code or Codex CLI, TMerge starts a stale branch's replay early only 
   title  = {TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed},
   author = {Yiying Zhang and Yutong Huang},
   year   = {2026},
-  note   = {arXiv link TODO}
+  eprint = {2612.14219},
+  archivePrefix = {arXiv},
+  url    = {https://arxiv.org/abs/2612.14219}
 }
 ```
 

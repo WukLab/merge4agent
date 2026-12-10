@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="TMerge logo">
+  <style>
+    .s { fill: none; stroke: #111; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+    .f { fill: #111; }
+  </style>
+  <circle class="s" cx="50" cy="50" r="44"/>
+  <path class="s" d="M32 26 C32 46 50 46 50 60 M68 26 C68 46 50 46 50 60 M50 60 L50 72"/>
+  <circle class="f" cx="32" cy="26" r="7"/>
+  <circle class="f" cx="68" cy="26" r="7"/>
+  <circle class="f" cx="50" cy="75" r="9"/>
+</svg>
